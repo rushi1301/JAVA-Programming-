@@ -47,7 +47,7 @@ public class Experiment_02
 
         // Objects using parameterized constructor
         Student s2 = new Student(101, "Tanuja", "ENTC");
-         // Object that gives only 1 parameter
+         // Object that gives only 1 argument
         Student s3 = new Student(102);
 
         // Display student details
